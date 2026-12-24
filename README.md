@@ -52,4 +52,7 @@ Plataforma digital da UniCatólica em que equipes de estudantes desenvolvem solu
 
 ## Contato
 
+- **E-mail profissional:** [prof.lcdiasq@gmail.com](mailto:prof.lcdiasq@gmail.com)
+- **E-mail acadêmico (UniCatólica):** [lucas.queiroz@p.catolica-to.edu.br](mailto:lucas.queiroz@p.catolica-to.edu.br)
+
 [Site](https://prof-lcdiasq.github.io/) · [LinkedIn](https://www.linkedin.com/in/lucasdiasq/) · [Currículo Lattes](https://busca-cv-lattes.cnpq.br/curriculo/5485725329775669) · [YouTube da LabsNet](https://www.youtube.com/@labstnet-to)
