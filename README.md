@@ -48,7 +48,7 @@ Plataforma digital da UniCatólica em que equipes de estudantes desenvolvem solu
 ## Formação
 
 - Pós-graduação em Cloud & AI DevOps, Impacta Digital (em andamento)
-- Especialização em Blue Team, programa Hackers do Bem (RNP/Escola Superior de Redes), concluída
+- Especialização em Blue Team, programa Hackers do Bem (RNP/Escola Superior de Redes), concluída em 2024 após os níveis Nivelamento, Básico e Fundamental ([validar emblema](https://ava.hackersdobem.org.br/badges/badge.php?hash=eb43944416535bddbbb5929b1d630c99efae6a25))
 - Pós-graduação em Telemática, Instituto Federal do Tocantins (IFTO)
 - Tecnólogo em Redes de Computadores, CEULP/ULBRA
 
