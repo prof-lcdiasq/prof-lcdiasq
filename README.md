@@ -45,6 +45,8 @@ Plataforma digital da UniCatólica em que equipes de estudantes desenvolvem solu
 
 ## Formação
 
+- Pós-graduação em Cloud & AI DevOps (em andamento)
+- Especialização em Blue Team, programa Hackers do Bem (RNP/Escola Superior de Redes)
 - Pós-graduação em Telemática, Instituto Federal do Tocantins (IFTO)
 - Tecnólogo em Redes de Computadores, CEULP/ULBRA
 
