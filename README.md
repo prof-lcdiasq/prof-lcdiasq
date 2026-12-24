@@ -23,7 +23,10 @@ Ferramenta gratuita e anônima de análise de risco para mulheres em situação 
 Comunidade de tecnologia que criei para compartilhar conhecimento. Participe pelo [Telegram](https://t.me/labsnet_comunidade) e pelo [YouTube](https://www.youtube.com/@labstnet-to).
 
 ### [HackaRun](https://hackarun.com.br/)
-Sou idealizador e coordenador do HackaRun, competição de tecnologia, inovação e empreendedorismo em que as equipes cumprem missões e desenvolvem uma solução tecnológica. A primeira edição ocorreu de 11 a 14 de novembro de 2026, em Palmas, realizada pelos cursos de Engenharia de Software e Inteligência Artificial da UniCatólica.
+Sou idealizador e coordenador do HackaRun, competição de tecnologia, inovação e empreendedorismo em que as equipes cumprem missões e desenvolvem uma solução tecnológica. A primeira edição ocorreu de 11 a 14 de novembro de 2026, em Palmas, realizada pelos cursos de Engenharia de Software e Inteligência Artificial da UniCatólica. A Liga Acadêmica de Engenharia de Software e Inteligência Artificial (LAES) participou da coordenação sob minha orientação.
+
+### [Desafio X](https://desafioxis.com.br/)
+Plataforma digital da UniCatólica em que equipes de estudantes desenvolvem soluções práticas para desafios ligados aos Objetivos de Desenvolvimento Sustentável (ODS) da ONU. Sou idealizador e supervisor da plataforma, criada em parceria com a UniCatólica.
 
 ## Certificações
 
