@@ -25,6 +25,8 @@ Comunidade de tecnologia que criei para compartilhar conhecimento. Participe pel
 ### [HackaRun](https://hackarun.com.br/)
 Sou idealizador e coordenador do HackaRun, competição de tecnologia, inovação e empreendedorismo em que as equipes cumprem missões e desenvolvem uma solução tecnológica. A primeira edição ocorreu de 11 a 14 de novembro de 2026, em Palmas, realizada pelos cursos de Engenharia de Software e Inteligência Artificial da UniCatólica. A Liga Acadêmica de Engenharia de Software e Inteligência Artificial (LAES) participou da coordenação sob minha orientação.
 
+**Números da edição:** 192 participantes · 47 equipes · 7 equipes finalistas · mais de 30 mentores · 3 palestrantes
+
 ### [Desafio X](https://desafioxis.com.br/)
 Plataforma digital da UniCatólica em que equipes de estudantes desenvolvem soluções práticas para desafios ligados aos Objetivos de Desenvolvimento Sustentável (ODS) da ONU. Sou idealizador e supervisor da plataforma, criada em parceria com a UniCatólica.
 
@@ -45,8 +47,8 @@ Plataforma digital da UniCatólica em que equipes de estudantes desenvolvem solu
 
 ## Formação
 
-- Pós-graduação em Cloud & AI DevOps (em andamento)
-- Especialização em Blue Team, programa Hackers do Bem (RNP/Escola Superior de Redes)
+- Pós-graduação em Cloud & AI DevOps, Impacta Digital (em andamento)
+- Especialização em Blue Team, programa Hackers do Bem (RNP/Escola Superior de Redes), concluída
 - Pós-graduação em Telemática, Instituto Federal do Tocantins (IFTO)
 - Tecnólogo em Redes de Computadores, CEULP/ULBRA
 
